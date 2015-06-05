@@ -1,7 +1,7 @@
 Simply run this command from your terminal.
 
 ```bash
-curl -OL bashhub.com/setup && bash setup
+curl -OL https://bashhub.com/setup && bash setup
 ```
 
 This will pulldown and run bashhub's installation file. If all is well you should see something like this:
