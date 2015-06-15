@@ -42,7 +42,7 @@ if [ -f ~/.bashhub/bashhub.sh ]; then
 fi
 ```
 
-Depending on what you use to conifgure your terminal (.profile, .bashrc, .bash_profile), this installation hook may need to be moved to the appropriate place.
+Depending on what you use to configure your terminal (.profile, .bashrc, .bash_profile), this installation hook may need to be moved to the appropriate place.
 
 ### Uninstall
 Bashhub's not for you? Sorry. Uninstall is super simple.
