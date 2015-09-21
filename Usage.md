@@ -20,6 +20,12 @@ $ bh -i -d
 Here's an example of interactive search followed by bashhub status.
 ![gif](http://i.imgur.com/fCIYlfO.gif)
 
+### Command Details
+From interactive search you can also access detailed information on each command by hitting `i` or `space` on any listed command.
+
+![Command Details](http://i.imgur.com/is0gNnB.png)
+
+
 ##Searching Examples
 
 The last 100 commands you executed anywhere. (100 is default limit without `-n`)
