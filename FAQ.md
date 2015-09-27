@@ -15,7 +15,7 @@ This context allows for incredibly detailed querying.
 They're stored in Bashhub's database. All commands are private. They're encrypted while at rest and in transit.
 
 ## Are commands private?
-Yes. You need an access token associated with your user account to retrieve your commands. 
+Yes. You need an access token associated with your user account to retrieve them. 
 
 
 ## Does Bashhub work across Systems?
