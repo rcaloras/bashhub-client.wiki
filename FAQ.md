@@ -20,3 +20,9 @@ Yes. You need an access token associated with your user account to retrieve them
 
 ## Does Bashhub work across Systems?
 Yes! You can install Bashhub on any system you use and commands are saved with respect to that system. Never lose another command again. 
+
+## How can I contribute?
+Feel free to open pull requests and issues on [Github](https://github.com/rcaloras/bashhub-client)
+
+## Contact?
+[@bashhub](https://twitter.com/bashhub)
