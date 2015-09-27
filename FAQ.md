@@ -1,4 +1,4 @@
-* ## What does Bashhub do?
+## What does Bashhub do?
 Bashhub saves every terminal command entered with context and provides powerful querying for it.
 
 ## What context does Bashhub save?
