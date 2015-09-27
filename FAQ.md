@@ -11,5 +11,12 @@ In addition to saving a terminal command. Bashhub also records several pieces of
 
 This context allows for incredibly detailed querying.
 
+## Where are my commands going?
+They're stored in Bashhub's database. All commands are private. They're encrypted while at rest and in transit.
+
+## Are commands private?
+Yes. You need an access token associated with your user account to retrieve your commands. 
+
+
 ## Does Bashhub work across Systems?
 Yes! You can install Bashhub on any system you use and commands are saved with respect to that system. Never lose another command again. 
