@@ -3,11 +3,11 @@ Bashhub saves every terminal command entered with context and provides powerful 
 
 ## What context does Bashhub save?
 In addition to saving a terminal command. Bashhub also records several pieces of information about the command including:
-- System
-- Session
-- Exit Status
-- Directory
-- Created At
++ System
++ Session
++ Exit Status
++ Directory
++ Created At
 
 This context allows for incredibly detailed querying.
 
