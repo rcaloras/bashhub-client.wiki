@@ -33,7 +33,7 @@ Just rerun the initial installation command.
 
 ### What does the install do?
 
-Bashhub will setup a directory at $HOME/.bashhub that contains a few scripts and a python virtual environment. If you check your bash profile you should see the installation hook.
+Bashhub will setup a directory at `$HOME/.bashhub` that contains a few scripts and a python virtual environment. If you check your bash profile you should see the installation hook.
 
 ```bash
 ### Bashhub.com Installation
