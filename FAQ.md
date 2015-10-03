@@ -1,6 +1,9 @@
 ## What does Bashhub do?
 Bashhub saves every terminal command entered with context and provides powerful querying for it.
 
+## How do I search?
+https://github.com/rcaloras/bashhub-client#usage
+
 ## What context does Bashhub save?
 In addition to saving a terminal command. Bashhub also records several pieces of information about the command including:
 
