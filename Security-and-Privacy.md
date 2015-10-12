@@ -4,7 +4,7 @@ This section tries to outline Bashhub's practices to address Security and Privac
 ###HTTPS
 ![SSL Certificate](https://pbs.twimg.com/media/BxY9gqFIIAAXPpE.png:large)
 
-All data communication is done using HTTPS. 
+All communication to Bashhub is over HTTPS. Bashhub's client uses [requests](https://github.com/kennethreitz/requests) to communicate with the server.
 
 ##Storage
 
