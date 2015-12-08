@@ -81,10 +81,12 @@ $ bh -dups "git"
 ```
 
 ##Bashhub Status
-You can get a summary of your user's stats/status by using the `status` command. 
+You can get a summary of your user's stats/status by using the `status` command.
+
 ```bash
 bashhub status
 ```
+
 Most of this information is also displayed on the user profile page.
 
 ```bash
