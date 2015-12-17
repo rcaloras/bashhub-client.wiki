@@ -101,6 +101,11 @@ Commands In Session: 3
 Commands Today: 47
 ```
 
+##Deleting Commands
+You can delete commands from Bashhub through interactive search by pressing `Delete` or `Backspace` while a command is highlighted. A small dialog box will open to confirm the commands deletion. If a command is deleted, it is permanently removed from Bashhub.
+
+![gif](http://i.imgur.com/sHzvEJx.gif)
+
 ##Filtering Commands
 You can filter commands from being recorded to Bashhub via a regex set to the environment variable `BH_FILTER`. These commands will be ignored and omittted from Bashhub.
 
