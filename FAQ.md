@@ -21,6 +21,11 @@ They're stored in Bashhub's database. All commands are private. Bashhub's comman
 Yes. You need an access token associated with your user account to retrieve them. 
 
 
+## Can I delete commands and control what commands are sent?
+Absolutely. You can manage and configure what commands are in Bashhub and what gets sent to Bashhub.
+Check the usage documentation for [deleting](https://github.com/rcaloras/bashhub-client#deleting-commands) and [filtering](https://github.com/rcaloras/bashhub-client#filtering-commands).
+
+
 ## Does Bashhub work across Systems?
 Yes! You can install Bashhub on any system you use and commands are saved with respect to that system. Never lose another command again. 
 
