@@ -13,7 +13,8 @@ You can search through your commands in a lot of different ways. Check `bh --hel
 One of the most useful features is interactive search which is accessed via `bh -i` or `ctrl + b`. This is similar to reverse search i.e. `ctrl + r`. Interactive search drops you into a small menu where you can select a command to run on the command line.
 
 Here's an example of interactive search followed by bashhub status.
-![gif](https://i.imgur.com/fCIYlfO.gif)
+
+![gif](http://i.imgur.com/xigf1Yu.gif)
 
 ### Command Details
 From interactive search you can also access detailed information on each command by hitting `i` or `space` on any listed command.
