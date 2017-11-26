@@ -1,7 +1,13 @@
 Simply run this command from your terminal.
 
+For bash:
 ```bash
 curl -OL https://bashhub.com/setup && bash setup
+```
+
+For zsh:
+```bash
+curl -OL https://bashhub.com/setup && zsh setup
 ```
 
 This will pulldown and run bashhub's installation file. If all is well you should see something like this:
