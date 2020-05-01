@@ -107,7 +107,7 @@ You can delete commands from Bashhub through interactive search by pressing `Del
 
 ![gif](https://i.imgur.com/sHzvEJx.gif)
 
-##Filtering Commands
+## Filtering Commands
 You can filter commands from being recorded to Bashhub via a regex set to the environment variable `BH_FILTER`. These commands will be ignored and omittted from Bashhub.
 
 ```bash
