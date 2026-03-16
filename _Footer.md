@@ -1,1 +1,0 @@
-https://github.com/ietf-tools/datatracker/actions/workflows/ci-run-tests.yml/badge.svg?event=pull_request_target
